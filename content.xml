@@ -1,0 +1,1810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605101823517OLEI7</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605101823513IA0V4</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778404824598</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>6d164ec2-e50a-40e9-afab-8ec491c07a98</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>En la piel de un científico</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>En la piel de un científico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>En la piel de un científico</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>6d164ec2-e50a-40e9-afab-8ec491c07a98</odePageId>
+      <odeBlockId>block-1778408965256-8651xlqbj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>6d164ec2-e50a-40e9-afab-8ec491c07a98</odePageId>
+          <odeBlockId>block-1778408965256-8651xlqbj</odeBlockId>
+          <odeIdeviceId>idevice-1778408965254-ca8p43qr1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Alguna vez te has preguntado por qué ocurren ciertos fenómenos a tu alrededor?</p>
+<p>¿Por qué algunas plantas crecen más rápido?<br />¿Por qué el hielo se derrite?<br />¿Por qué ciertos objetos flotan y otros no?<br />¿Cómo sabemos si una información científica es verdadera?<br />Durante las próximas sesiones te convertirás en un auténtico equipo de investigación científica. Trabajarás como hacen los científicos y científicas reales: observarás, formularás hipótesis, experimentarás, recogerás datos y comunicarás resultados.</p>
+<p>Tu misión será diseñar y desarrollar una pequeña investigación científica en grupo usando herramientas digitales y aplicando el método científico.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778408965254-ca8p43qr1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Alguna vez te has preguntado por qué ocurren ciertos fenómenos a tu alrededor?</p>\n<p>¿Por qué algunas plantas crecen más rápido?<br />¿Por qué el hielo se derrite?<br />¿Por qué ciertos objetos flotan y otros no?<br />¿Cómo sabemos si una información científica es verdadera?<br />Durante las próximas sesiones te convertirás en un auténtico equipo de investigación científica. Trabajarás como hacen los científicos y científicas reales: observarás, formularás hipótesis, experimentarás, recogerás datos y comunicarás resultados.</p>\n<p>Tu misión será diseñar y desarrollar una pequeña investigación científica en grupo usando herramientas digitales y aplicando el método científico.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778409009040-qixq0ctf9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Guía didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778409009040-qixq0ctf9</odePageId>
+      <odeBlockId>block-1778409029336-4y73ulryn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778409009040-qixq0ctf9</odePageId>
+          <odeBlockId>block-1778409029336-4y73ulryn</odeBlockId>
+          <odeIdeviceId>idevice-1778409029335-dyix5xn5t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al finalizar esta situación de aprendizaje serás capaz de:</p>
+<ul>
+<li>Formular preguntas científicas</li>
+<li>Elaborar hipótesis razonadas</li>
+<li>Diseñar experimentos sencillos</li>
+<li>Recoger e interpretar datos</li>
+<li>Crear gráficas y tablas</li>
+<li>Utilizar herramientas digitales científicas</li>
+<li>Elaborar un informe científico</li>
+<li>Exponer resultados como un investigador/a real</li>
+</ul>
+<p></p>
+<p><strong>Producto final: Proyecto científico en grupo</strong></p>
+<p>Cada grupo elaborará:</p>
+<ul>
+<li>Una investigación científica sencilla.<br />Un informe digital.<br />Una presentación visual.<br />Una exposición oral final.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778409029335-dyix5xn5t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al finalizar esta situación de aprendizaje serás capaz de:</p>\n<ul>\n<li>Formular preguntas científicas</li>\n<li>Elaborar hipótesis razonadas</li>\n<li>Diseñar experimentos sencillos</li>\n<li>Recoger e interpretar datos</li>\n<li>Crear gráficas y tablas</li>\n<li>Utilizar herramientas digitales científicas</li>\n<li>Elaborar un informe científico</li>\n<li>Exponer resultados como un investigador/a real</li>\n</ul>\n<p></p>\n<p><strong>Producto final: Proyecto científico en grupo</strong></p>\n<p>Cada grupo elaborará:</p>\n<ul>\n<li>Una investigación científica sencilla.<br />Un informe digital.<br />Una presentación visual.<br />Una exposición oral final.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778410094306-lbcwv26oo</odePageId>
+  <odeParentPageId>page-1778409009040-qixq0ctf9</odeParentPageId>
+  <pageName>1.1. Descripción</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.1. Descripción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778410094306-lbcwv26oo</odePageId>
+      <odeBlockId>block-1778410122130-yiib65hko</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778410094306-lbcwv26oo</odePageId>
+          <odeBlockId>block-1778410122130-yiib65hko</odeBlockId>
+          <odeIdeviceId>idevice-1778410122129-g5hos8fdk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Título</strong>: Investigamos como científicos: aplicando el método científico en el aula<br /></p>
+<p style="text-align: justify;"><strong>Contenidos</strong><br />El método científico: sus etapas.<br />Medida de magnitudes: Sistema Internacional de Unidades y notación científica.<br />Utilización de las tecnologías de la información y la comunicación.<br />El trabajo en el laboratorio.<br />Proyecto de investigación.<br /></p>
+<p style="text-align: justify;"><strong>Nivel al que va dirigido</strong>: 2º de Educación Secundaria Obligatoria (ESO)</p>
+<p style="text-align: justify;"><strong>Centro de interés o temática: </strong>La actividad científica y el método científico como herramienta para comprender fenómenos naturales cotidianos, fomentando el pensamiento crítico y la experimentación.<br /></p>
+<p style="text-align: justify;"><strong>Temporalización aproximada</strong>: 9 sesiones</p>
+<p style="text-align: justify;"><strong>Materia o materias implicadas</strong>: Física y Química</p>
+<p style="text-align: justify;"><strong>Idioma</strong>: Castellano</p>
+<p style="text-align: justify;"><strong>Descripción general</strong><br />La presente situación de aprendizaje se fundamenta en la integración de las tecnologías de la información y la comunicación (TIC) como herramienta clave para el desarrollo del pensamiento científico y la competencia digital del alumnado. El alumnado observa y reflexiona sobre fenómenos naturales, al tiempo que aprende a buscar, seleccionar y contrastar información digital, desarrollando una actitud crítica ante las fuentes disponibles en internet. Este proceso resulta especialmente relevante en un contexto caracterizado por la sobreabundancia de información. El uso de herramientas digitales permite al alumnado acceder a información científica fiable, discriminar entre fuentes válidas y no válidas, registrar y analizar datos experimentales mediante hojas de cálculo, así como representar dichos datos de forma visual a través de tablas y gráficas. Asimismo, facilita la elaboración y comunicación de resultados mediantepresentaciones digitales, favoreciendo tanto la competencia comunicativa como el uso responsable de las tecnologías.<br /></p>
+<p style="text-align: justify;"><strong>Justificación de la propuesta</strong><br />La presente propuesta se fundamenta en una práctica previa desarrollada en el aula, en la que el alumnado trabajó de forma cooperativa en la investigación de contenidos científicos utilizando herramientas digitales para la búsqueda, selección y organización de la información, así como para la elaboración y exposición de presentaciones. Esta experiencia permitió constatar que el uso de las tecnologías facilita el acceso a la información y favorece la implicación del alumnado, pero también evidenció la necesidad de desarrollar habilidades relacionadas con el análisis crítico y la gestión de la información. A partir de esta evidencia, la propuesta actual traslada y adapta estos elementos al contexto de la Física y Química en 2º de ESO, estructurándolos a través del método científico y manteniendo un enfoque de aprendizaje activo. De este modo, el alumnado no se limita a recibir información, sino que la construye mediante la investigación, la experimentación y el uso de herramientas digitales. Asimismo, el alumnado participa activamente en la comunicación de resultados y se enfrenta a posibles dificultades técnicas o relacionadas con la gestión de la información, que son abordadas mediante la intervención docente y la colaboración entre compañeros. El papel del docente se centra en la orientación y acompañamiento del proceso de aprendizaje, facilitando la comprensión de los contenidos y el uso adecuado de las herramientas digitales. La evaluación se realiza mediante rúbricas previamente establecidas, que permiten valorar tanto los contenidos científicos como el uso de las tecnologías, la organización de la información y la claridad en la exposición. Por último, la propuesta contempla la necesidad de una planificación flexible que permita gestionar la incertidumbre derivada del uso de tecnologías y del propio proceso experimental, incorporando ajustes cuando sea necesario. En definitiva, esta situación de aprendizaje se configura como una evolución coherente de la práctica docente previa, integrando de manera estructurada las tecnologías de la información y la comunicación en el aprendizaje del método científico, y promoviendo un enfoque activo, competencial y contextualizado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410122129-g5hos8fdk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Título</strong>: Investigamos como científicos: aplicando el método científico en el aula<br /></p>\n<p style=\"text-align: justify;\"><strong>Contenidos</strong><br />El método científico: sus etapas.<br />Medida de magnitudes: Sistema Internacional de Unidades y notación científica.<br />Utilización de las tecnologías de la información y la comunicación.<br />El trabajo en el laboratorio.<br />Proyecto de investigación.<br /></p>\n<p style=\"text-align: justify;\"><strong>Nivel al que va dirigido</strong>: 2º de Educación Secundaria Obligatoria (ESO)</p>\n<p style=\"text-align: justify;\"><strong>Centro de interés o temática: </strong>La actividad científica y el método científico como herramienta para comprender fenómenos naturales cotidianos, fomentando el pensamiento crítico y la experimentación.<br /></p>\n<p style=\"text-align: justify;\"><strong>Temporalización aproximada</strong>: 9 sesiones</p>\n<p style=\"text-align: justify;\"><strong>Materia o materias implicadas</strong>: Física y Química</p>\n<p style=\"text-align: justify;\"><strong>Idioma</strong>: Castellano</p>\n<p style=\"text-align: justify;\"><strong>Descripción general</strong><br />La presente situación de aprendizaje se fundamenta en la integración de las tecnologías de la información y la comunicación (TIC) como herramienta clave para el desarrollo del pensamiento científico y la competencia digital del alumnado. El alumnado observa y reflexiona sobre fenómenos naturales, al tiempo que aprende a buscar, seleccionar y contrastar información digital, desarrollando una actitud crítica ante las fuentes disponibles en internet. Este proceso resulta especialmente relevante en un contexto caracterizado por la sobreabundancia de información. El uso de herramientas digitales permite al alumnado acceder a información científica fiable, discriminar entre fuentes válidas y no válidas, registrar y analizar datos experimentales mediante hojas de cálculo, así como representar dichos datos de forma visual a través de tablas y gráficas. Asimismo, facilita la elaboración y comunicación de resultados mediantepresentaciones digitales, favoreciendo tanto la competencia comunicativa como el uso responsable de las tecnologías.<br /></p>\n<p style=\"text-align: justify;\"><strong>Justificación de la propuesta</strong><br />La presente propuesta se fundamenta en una práctica previa desarrollada en el aula, en la que el alumnado trabajó de forma cooperativa en la investigación de contenidos científicos utilizando herramientas digitales para la búsqueda, selección y organización de la información, así como para la elaboración y exposición de presentaciones. Esta experiencia permitió constatar que el uso de las tecnologías facilita el acceso a la información y favorece la implicación del alumnado, pero también evidenció la necesidad de desarrollar habilidades relacionadas con el análisis crítico y la gestión de la información. A partir de esta evidencia, la propuesta actual traslada y adapta estos elementos al contexto de la Física y Química en 2º de ESO, estructurándolos a través del método científico y manteniendo un enfoque de aprendizaje activo. De este modo, el alumnado no se limita a recibir información, sino que la construye mediante la investigación, la experimentación y el uso de herramientas digitales. Asimismo, el alumnado participa activamente en la comunicación de resultados y se enfrenta a posibles dificultades técnicas o relacionadas con la gestión de la información, que son abordadas mediante la intervención docente y la colaboración entre compañeros. El papel del docente se centra en la orientación y acompañamiento del proceso de aprendizaje, facilitando la comprensión de los contenidos y el uso adecuado de las herramientas digitales. La evaluación se realiza mediante rúbricas previamente establecidas, que permiten valorar tanto los contenidos científicos como el uso de las tecnologías, la organización de la información y la claridad en la exposición. Por último, la propuesta contempla la necesidad de una planificación flexible que permita gestionar la incertidumbre derivada del uso de tecnologías y del propio proceso experimental, incorporando ajustes cuando sea necesario. En definitiva, esta situación de aprendizaje se configura como una evolución coherente de la práctica docente previa, integrando de manera estructurada las tecnologías de la información y la comunicación en el aprendizaje del método científico, y promoviendo un enfoque activo, competencial y contextualizado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778410839431-9s5wnk89c</odePageId>
+  <odeParentPageId>page-1778409009040-qixq0ctf9</odeParentPageId>
+  <pageName>1.2. Producto final</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.2. Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1.2. Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778410839431-9s5wnk89c</odePageId>
+      <odeBlockId>block-1778410895895-qv4c3geqj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778410839431-9s5wnk89c</odePageId>
+          <odeBlockId>block-1778410895895-qv4c3geqj</odeBlockId>
+          <odeIdeviceId>idevice-1778410895893-ny7pfhy0c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Producto final</strong><br />El producto final de esta Situación de Aprendizaje consistirá en la elaboración y presentación de un proyecto de investigación científica realizado en pequeños grupos, en el que el alumnado aplicará las distintas fases del método científico para estudiar un fenómeno cercano y cotidiano.</p>
+<p>Cada grupo deberá:</p>
+<ul>
+<li>Formular una pregunta de investigación relacionada con un fenómeno observable.</li>
+<li>Elaborar una hipótesis razonada.</li>
+<li>Diseñar y realizar un experimento sencillo.</li>
+<li>Recoger y organizar datos mediante tablas y gráficas.</li>
+<li>Analizar los resultados obtenidos.</li>
+<li>Extraer conclusiones justificadas científicamente.</li>
+<li>Comunicar el proceso y los resultados mediante herramientas digitales.<br /></li>
+</ul>
+<p>El alumnado elaborará un informe estructurado que incluirá:</p>
+<ul>
+<li>Título del proyecto.</li>
+<li>Pregunta de investigación.</li>
+<li>Hipótesis.</li>
+<li>Materiales utilizados.</li>
+<li>Procedimiento experimental.</li>
+<li>Resultados obtenidos.</li>
+<li>Tablas y gráficas.</li>
+<li>Conclusiones finales.</li>
+</ul>
+<p>Presentación visual digital<br />Cada grupo diseñará una presentación digital utilizando herramientas como Canva o Google Slides para apoyar la comunicación de sus resultados científicos.</p>
+<p>Exposición oral<br />Finalmente, el alumnado presentará su investigación al resto de la clase simulando un pequeño congreso científico, utilizando vocabulario científico adecuado y justificando las conclusiones alcanzadas.</p>
+<p> <br />Este producto final permitirá al alumnado desarrollar competencias científicas, digitales y comunicativas mediante una experiencia práctica, cooperativa y contextualizada, favoreciendo además la autonomía, el pensamiento crítico y la alfabetización científica.<br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410895893-ny7pfhy0c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Producto final</strong><br />El producto final de esta Situación de Aprendizaje consistirá en la elaboración y presentación de un proyecto de investigación científica realizado en pequeños grupos, en el que el alumnado aplicará las distintas fases del método científico para estudiar un fenómeno cercano y cotidiano.</p>\n<p>Cada grupo deberá:</p>\n<ul>\n<li>Formular una pregunta de investigación relacionada con un fenómeno observable.</li>\n<li>Elaborar una hipótesis razonada.</li>\n<li>Diseñar y realizar un experimento sencillo.</li>\n<li>Recoger y organizar datos mediante tablas y gráficas.</li>\n<li>Analizar los resultados obtenidos.</li>\n<li>Extraer conclusiones justificadas científicamente.</li>\n<li>Comunicar el proceso y los resultados mediante herramientas digitales.<br /></li>\n</ul>\n<p>El alumnado elaborará un informe estructurado que incluirá:</p>\n<ul>\n<li>Título del proyecto.</li>\n<li>Pregunta de investigación.</li>\n<li>Hipótesis.</li>\n<li>Materiales utilizados.</li>\n<li>Procedimiento experimental.</li>\n<li>Resultados obtenidos.</li>\n<li>Tablas y gráficas.</li>\n<li>Conclusiones finales.</li>\n</ul>\n<p>Presentación visual digital<br />Cada grupo diseñará una presentación digital utilizando herramientas como Canva o Google Slides para apoyar la comunicación de sus resultados científicos.</p>\n<p>Exposición oral<br />Finalmente, el alumnado presentará su investigación al resto de la clase simulando un pequeño congreso científico, utilizando vocabulario científico adecuado y justificando las conclusiones alcanzadas.</p>\n<p> <br />Este producto final permitirá al alumnado desarrollar competencias científicas, digitales y comunicativas mediante una experiencia práctica, cooperativa y contextualizada, favoreciendo además la autonomía, el pensamiento crítico y la alfabetización científica.<br /> <br /> <br /> <br /> <br /> <br /> <br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778428096127-tg8qt5zn9</odePageId>
+  <odeParentPageId>page-1778409009040-qixq0ctf9</odeParentPageId>
+  <pageName>1.3. Curación de contenidos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.3. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1.3. Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778428096127-tg8qt5zn9</odePageId>
+      <odeBlockId>block-1778428098997-8aig23te3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778428096127-tg8qt5zn9</odePageId>
+          <odeBlockId>block-1778428098997-8aig23te3</odeBlockId>
+          <odeIdeviceId>idevice-1778428098996-vich8d71f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace podréis encontrar una curación de contenidos donde aparecen las herramientas de las que se sirve en el día a día de clase.</p>
+<p><a href="https://padlet.com/migue4m88/recursos-para-el-proyecto-de-somos-ciencia-el-m-todo-cient-f-kz8dedrmnerobp11" title="">https://padlet.com/migue4m88/recursos-para-el-proyecto-de-somos-ciencia-el-m-todo-cient-f-kz8dedrmnerobp11</a></p>
+<p></p>
+<p>Por otro lado, aquí tenemos otra curación de contenidos de la que podréis escoger tutoriales y herramientas:</p>
+<p><a href="https://wakelet.com/wake/D04qOK4ke2Sz_jCJoN_Ut" title="">https://wakelet.com/wake/D04qOK4ke2Sz_jCJoN_Ut</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778428098996-vich8d71f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace podréis encontrar una curación de contenidos donde aparecen las herramientas de las que se sirve en el día a día de clase.</p>\n<p><a href=\"https://padlet.com/migue4m88/recursos-para-el-proyecto-de-somos-ciencia-el-m-todo-cient-f-kz8dedrmnerobp11\" title=\"\">https://padlet.com/migue4m88/recursos-para-el-proyecto-de-somos-ciencia-el-m-todo-cient-f-kz8dedrmnerobp11</a></p>\n<p></p>\n<p>Por otro lado, aquí tenemos otra curación de contenidos de la que podréis escoger tutoriales y herramientas:</p>\n<p><a href=\"https://wakelet.com/wake/D04qOK4ke2Sz_jCJoN_Ut\" title=\"\">https://wakelet.com/wake/D04qOK4ke2Sz_jCJoN_Ut</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778410469542-s850lds4u</odePageId>
+  <odeParentPageId>page-1778409009040-qixq0ctf9</odeParentPageId>
+  <pageName>1.4. Relación curricular</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.4. Relación curricular</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1.4. Relación curricular</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778410469542-s850lds4u</odePageId>
+      <odeBlockId>block-1778410565785-tzxpyyvgw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778410469542-s850lds4u</odePageId>
+          <odeBlockId>block-1778410565785-tzxpyyvgw</odeBlockId>
+          <odeIdeviceId>idevice-1778410565784-h80kkuqv7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 288px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;"><strong>SABERES BÁSICOS</strong></td>
+<td style="width: 32.5362%; height: 33px;"><strong>CRITERIOS DE EVALUACIÓN</strong></td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 67.4638%; height: 57px;">FYQ.2.A.1. Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental.</td>
+<td style="width: 32.5362%; height: 57px;">1.3, 2.2, 2.3, 5.2 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.A.2. Trabajo experimental y proyectos de investigación.</td>
+<td style="width: 32.5362%; height: 33px;">1.2, 2.2, 3.3, 5.1 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.A.3. Entornos y recursos de aprendizaje científico: laboratorio y herramientas tecnológicas.</td>
+<td style="width: 32.5362%; height: 33px;">3.3, 4.1, 4.2, 5.1 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.A.4. Uso del lenguaje científico, Sistema Internacional y herramientas matemáticas.</td>
+<td style="width: 32.5362%; height: 33px;">1.2, 3.1, 3.2 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.A.5. Interpretación y producción de información científica en diferentes formatos. </td>
+<td style="width: 32.5362%; height: 33px;">1.1, 2.3, 4.2, 5.2, 6.2 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.A.6. Valoración de la cultura científica y del papel de científicos y científicas.</td>
+<td style="width: 32.5362%; height: 33px;">6.1, 6.2 </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 67.4638%; height: 33px;">FYQ.2.B.2. Realización de experimentos relacionados con los sistemas materiales.</td>
+<td style="width: 32.5362%; height: 33px;">2.1, 2.2, 3.3, 4.2 </td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410565784-h80kkuqv7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 288px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\"><strong>SABERES BÁSICOS</strong></td>\n<td style=\"width: 32.5362%; height: 33px;\"><strong>CRITERIOS DE EVALUACIÓN</strong></td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 67.4638%; height: 57px;\">FYQ.2.A.1. Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental.</td>\n<td style=\"width: 32.5362%; height: 57px;\">1.3, 2.2, 2.3, 5.2 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.A.2. Trabajo experimental y proyectos de investigación.</td>\n<td style=\"width: 32.5362%; height: 33px;\">1.2, 2.2, 3.3, 5.1 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.A.3. Entornos y recursos de aprendizaje científico: laboratorio y herramientas tecnológicas.</td>\n<td style=\"width: 32.5362%; height: 33px;\">3.3, 4.1, 4.2, 5.1 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.A.4. Uso del lenguaje científico, Sistema Internacional y herramientas matemáticas.</td>\n<td style=\"width: 32.5362%; height: 33px;\">1.2, 3.1, 3.2 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.A.5. Interpretación y producción de información científica en diferentes formatos. </td>\n<td style=\"width: 32.5362%; height: 33px;\">1.1, 2.3, 4.2, 5.2, 6.2 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.A.6. Valoración de la cultura científica y del papel de científicos y científicas.</td>\n<td style=\"width: 32.5362%; height: 33px;\">6.1, 6.2 </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 67.4638%; height: 33px;\">FYQ.2.B.2. Realización de experimentos relacionados con los sistemas materiales.</td>\n<td style=\"width: 32.5362%; height: 33px;\">2.1, 2.2, 3.3, 4.2 </td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778411140231-ou00j952m</odePageId>
+  <odeParentPageId>page-1778409009040-qixq0ctf9</odeParentPageId>
+  <pageName>1.5. Perfil competencial de salida</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1.5. Perfil competencial de salida</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1.5. Perfil competencial de salida</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778411140231-ou00j952m</odePageId>
+      <odeBlockId>block-1778411144283-67eyw1bvs</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778411140231-ou00j952m</odePageId>
+          <odeBlockId>block-1778411144283-67eyw1bvs</odeBlockId>
+          <odeIdeviceId>idevice-1778411144282-ujxiy1otr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Perfil competencial de salida<br />Esta Situación de Aprendizaje contribuye al desarrollo del perfil competencial de salida del alumnado mediante la adquisición de competencias relacionadas con la comunicación científica, el pensamiento crítico, la investigación, el trabajo cooperativo y el uso responsable de herramientas digitales.</p>
+<ul>
+<li>CCL1: Expresa ideas, hipótesis y conclusiones científicas de forma oral y escrita utilizando un lenguaje adecuado.</li>
+<li>CCL2: Comprende e interpreta información científica procedente de textos y recursos digitales.</li>
+<li>CCL3: Busca, selecciona y contrasta información de manera crítica y responsable.</li>
+<li>STEM1: Aplica el razonamiento científico para explicar fenómenos del entorno.</li>
+<li>STEM2: Utiliza el método científico para investigar y resolver problemas sencillos.</li>
+<li>STEM4: Interpreta y representa datos mediante tablas, gráficas y herramientas digitales.</li>
+<li>CD1: Utiliza herramientas digitales para investigar, elaborar informes y presentar información.</li>
+<li>CD2: Participa de forma segura y responsable en entornos digitales.</li>
+<li>CPSAA3: Trabaja de forma cooperativa mostrando responsabilidad y autonomía.</li>
+<li>CPSAA4: Desarrolla pensamiento crítico y estrategias de resolución de problemas.</li>
+<li>CE1: Planifica y desarrolla proyectos científicos sencillos mostrando iniciativa.</li>
+<li>CE3: Comunica resultados científicos utilizando recursos digitales y creativos.</li>
+<li>CCEC3: Expresa información científica mediante producciones visuales y creativas.</li>
+<li>CCEC4: Utiliza diferentes formatos digitales para comunicar información de forma eficaz.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778411144282-ujxiy1otr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Perfil competencial de salida<br />Esta Situación de Aprendizaje contribuye al desarrollo del perfil competencial de salida del alumnado mediante la adquisición de competencias relacionadas con la comunicación científica, el pensamiento crítico, la investigación, el trabajo cooperativo y el uso responsable de herramientas digitales.</p>\n<ul>\n<li>CCL1: Expresa ideas, hipótesis y conclusiones científicas de forma oral y escrita utilizando un lenguaje adecuado.</li>\n<li>CCL2: Comprende e interpreta información científica procedente de textos y recursos digitales.</li>\n<li>CCL3: Busca, selecciona y contrasta información de manera crítica y responsable.</li>\n<li>STEM1: Aplica el razonamiento científico para explicar fenómenos del entorno.</li>\n<li>STEM2: Utiliza el método científico para investigar y resolver problemas sencillos.</li>\n<li>STEM4: Interpreta y representa datos mediante tablas, gráficas y herramientas digitales.</li>\n<li>CD1: Utiliza herramientas digitales para investigar, elaborar informes y presentar información.</li>\n<li>CD2: Participa de forma segura y responsable en entornos digitales.</li>\n<li>CPSAA3: Trabaja de forma cooperativa mostrando responsabilidad y autonomía.</li>\n<li>CPSAA4: Desarrolla pensamiento crítico y estrategias de resolución de problemas.</li>\n<li>CE1: Planifica y desarrolla proyectos científicos sencillos mostrando iniciativa.</li>\n<li>CE3: Comunica resultados científicos utilizando recursos digitales y creativos.</li>\n<li>CCEC3: Expresa información científica mediante producciones visuales y creativas.</li>\n<li>CCEC4: Utiliza diferentes formatos digitales para comunicar información de forma eficaz.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778411234306-aei9pjbe4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Secuenciación didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Secuenciación didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778411234306-aei9pjbe4</odePageId>
+      <odeBlockId>block-1778411582314-31hvoyna1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778411234306-aei9pjbe4</odePageId>
+          <odeBlockId>block-1778411582314-31hvoyna1</odeBlockId>
+          <odeIdeviceId>idevice-1778411582313-hqra8c0ot</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Linea temporal</h1>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/linea tempo con grups.png" width="1854" height="1311" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778411582313-hqra8c0ot","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Linea temporal</h1>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/linea tempo con grups.png\" width=\"1854\" height=\"1311\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778411892131-udfd4mtrl</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 1. Introducción.</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1. Introducción.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 1. Introducción.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778411892131-udfd4mtrl</odePageId>
+      <odeBlockId>block-1778412324346-lp2xb11vg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778411892131-udfd4mtrl</odePageId>
+          <odeBlockId>block-1778412324346-lp2xb11vg</odeBlockId>
+          <odeIdeviceId>idevice-1778412324345-tkgd3gha8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Introducción al método científico</strong></p>
+<p><br />La ciencia no consiste en memorizar cosas.</p>
+<p>La ciencia consiste en hacerse preguntas.</p>
+<p>Los científicos observan el mundo e intentan explicar cómo funciona utilizando pruebas, experimentos y razonamientos.</p>
+<p></p>
+<p>El <strong>método científico </strong>es una metodología para obtener nuevos conocimientos, que ha caracterizado históricamente a la ciencia. Consiste en la observación sistemática, medición, experimentación y la formulación, análisis y modificación de hipótesis.[1] Las principales características de un método científico válido son la falsabilidad y la reproducibilidad y repetibilidad de los resultados, corroborada por revisión por pares. </p>
+<p><br /></p>
+<p><strong>Ejercicio 1.</strong> ¿Cómo describirías la ciencia? Visualiza este vídeo de Quantum Fracture y relata la idea que te haya quedado después de verlo.</p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/Nwe7M71Fqxo" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /></p>
+<p><strong>Ejercicio 2</strong>. Piensa y responde.</p>
+<p><br />Observa estas situaciones:</p>
+<ol>
+<li>Una planta crece más rápido cerca de la ventana.</li>
+<li>Un cubito de hielo desaparece al sol.</li>
+<li>Una lata flota en agua salada pero no en agua dulce.<br /></li>
+</ol>
+<p>¿Cómo explicarías estos fenómenos?</p>
+<p></p>
+<p><strong>Ejercicio 3. </strong>Clasifica:<br />¿Es ciencia o pseudociencia?</p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3016%;"><br /></td>
+<td style="width: 33.3016%;">Ciencia</td>
+<td style="width: 33.3045%;">Pseudociencia</td>
+</tr>
+<tr>
+<td style="width: 33.3016%;">Medicina</td>
+<td style="width: 33.3016%;"><br /></td>
+<td style="width: 33.3045%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3016%;">Astrología</td>
+<td style="width: 33.3016%;"><br /></td>
+<td style="width: 33.3045%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3016%;">Astronomía</td>
+<td style="width: 33.3016%;"><br /></td>
+<td style="width: 33.3045%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3016%;">Física</td>
+<td style="width: 33.3016%;"><br /></td>
+<td style="width: 33.3045%;"></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412324345-tkgd3gha8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Introducción al método científico</strong></p>\n<p><br />La ciencia no consiste en memorizar cosas.</p>\n<p>La ciencia consiste en hacerse preguntas.</p>\n<p>Los científicos observan el mundo e intentan explicar cómo funciona utilizando pruebas, experimentos y razonamientos.</p>\n<p></p>\n<p>El <strong>método científico </strong>es una metodología para obtener nuevos conocimientos, que ha caracterizado históricamente a la ciencia. Consiste en la observación sistemática, medición, experimentación y la formulación, análisis y modificación de hipótesis.[1] Las principales características de un método científico válido son la falsabilidad y la reproducibilidad y repetibilidad de los resultados, corroborada por revisión por pares. </p>\n<p><br /></p>\n<p><strong>Ejercicio 1.</strong> ¿Cómo describirías la ciencia? Visualiza este vídeo de Quantum Fracture y relata la idea que te haya quedado después de verlo.</p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/Nwe7M71Fqxo\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p>\n<p><strong>Ejercicio 2</strong>. Piensa y responde.</p>\n<p><br />Observa estas situaciones:</p>\n<ol>\n<li>Una planta crece más rápido cerca de la ventana.</li>\n<li>Un cubito de hielo desaparece al sol.</li>\n<li>Una lata flota en agua salada pero no en agua dulce.<br /></li>\n</ol>\n<p>¿Cómo explicarías estos fenómenos?</p>\n<p></p>\n<p><strong>Ejercicio 3. </strong>Clasifica:<br />¿Es ciencia o pseudociencia?</p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.3016%;\"><br /></td>\n<td style=\"width: 33.3016%;\">Ciencia</td>\n<td style=\"width: 33.3045%;\">Pseudociencia</td>\n</tr>\n<tr>\n<td style=\"width: 33.3016%;\">Medicina</td>\n<td style=\"width: 33.3016%;\"><br /></td>\n<td style=\"width: 33.3045%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3016%;\">Astrología</td>\n<td style=\"width: 33.3016%;\"><br /></td>\n<td style=\"width: 33.3045%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3016%;\">Astronomía</td>\n<td style=\"width: 33.3016%;\"><br /></td>\n<td style=\"width: 33.3045%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3016%;\">Física</td>\n<td style=\"width: 33.3016%;\"><br /></td>\n<td style=\"width: 33.3045%;\"></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412383931-eyrpdxgkn</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 2. Las fases del método científico.</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2. Las fases del método científico.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412383931-eyrpdxgkn</odePageId>
+      <odeBlockId>block-1778412387387-0ga9ofj2x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412383931-eyrpdxgkn</odePageId>
+          <odeBlockId>block-1778412387387-0ga9ofj2x</odeBlockId>
+          <odeIdeviceId>idevice-1778412387386-dtfif49w6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ordenación de las fases del método científico y creación de una presentación digital. Trabajo en pequeño grupo.</p>
+<p></p>
+<p style="text-align: center;"><strong>¿Qué vamos a aprender?</strong></p>
+<p style="text-align: left;">En esta sesión aprenderás a reconocer y ordenar correctamente las fases del método científico. Además, trabajarás en equipo para crear una pequeña presentación digital sobre cómo trabajan los científicos y científicas.</p>
+<p>¿Qué es el método científico? Como vimos en la primera sesión, el método científico es una forma organizada de investigar y comprender fenómenos que ocurren a nuestro alrededor. Gracias al método científico podemos descubrir cómo funciona el mundo.</p>
+<p style="text-align: center;"><strong>Fases del Método Científico</strong></p>
+<p><strong>1. Observación</strong><br />Todo comienza observando un fenómeno.</p>
+<p>Ejemplo:</p>
+<p>“Una planta situada cerca de la ventana crece más rápido.”<br /> <br /><strong>2. Pregunta o problema</strong><br />A partir de la observación surge una pregunta.</p>
+<p>Ejemplo:</p>
+<p>“¿Influye la luz en el crecimiento de las plantas?”<br /> <br /><strong>3. Hipótesis</strong><br />Una hipótesis es una posible explicación que después comprobaremos.</p>
+<p>Ejemplo:</p>
+<p>“Las plantas que reciben más luz crecerán más rápido.”<br /> <br /><strong>4. Experimentación</strong><br />Se realiza un experimento para comprobar si la hipótesis es correcta.</p>
+<p>Ejemplo:</p>
+<p>Colocar una planta al sol.<br />Colocar otra en la sombra.<br />Medir su crecimiento.<br /> <br /><strong>5. Recogida y análisis de datos</strong><br />Los científicos registran resultados mediante tablas, medidas o gráficas.</p>
+<p><strong>6. Conclusión</strong><br />Se interpretan los resultados obtenidos.</p>
+<p>Ejemplo:</p>
+<p>“La planta que recibió más luz creció más rápido.”<br /> <br /><strong>7. Comunicación de resultados</strong><br />Los científicos comparten sus descubrimientos mediante informes, artículos o presentaciones.</p>
+<p> </p>
+<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/IbGtpup-1rE?t=14s" allowfullscreen="allowfullscreen"></iframe></p>
+<p style="text-align: center;"></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412387386-dtfif49w6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ordenación de las fases del método científico y creación de una presentación digital. Trabajo en pequeño grupo.</p>\n<p></p>\n<p style=\"text-align: center;\"><strong>¿Qué vamos a aprender?</strong></p>\n<p style=\"text-align: left;\">En esta sesión aprenderás a reconocer y ordenar correctamente las fases del método científico. Además, trabajarás en equipo para crear una pequeña presentación digital sobre cómo trabajan los científicos y científicas.</p>\n<p>¿Qué es el método científico? Como vimos en la primera sesión, el método científico es una forma organizada de investigar y comprender fenómenos que ocurren a nuestro alrededor. Gracias al método científico podemos descubrir cómo funciona el mundo.</p>\n<p style=\"text-align: center;\"><strong>Fases del Método Científico</strong></p>\n<p><strong>1. Observación</strong><br />Todo comienza observando un fenómeno.</p>\n<p>Ejemplo:</p>\n<p>“Una planta situada cerca de la ventana crece más rápido.”<br /> <br /><strong>2. Pregunta o problema</strong><br />A partir de la observación surge una pregunta.</p>\n<p>Ejemplo:</p>\n<p>“¿Influye la luz en el crecimiento de las plantas?”<br /> <br /><strong>3. Hipótesis</strong><br />Una hipótesis es una posible explicación que después comprobaremos.</p>\n<p>Ejemplo:</p>\n<p>“Las plantas que reciben más luz crecerán más rápido.”<br /> <br /><strong>4. Experimentación</strong><br />Se realiza un experimento para comprobar si la hipótesis es correcta.</p>\n<p>Ejemplo:</p>\n<p>Colocar una planta al sol.<br />Colocar otra en la sombra.<br />Medir su crecimiento.<br /> <br /><strong>5. Recogida y análisis de datos</strong><br />Los científicos registran resultados mediante tablas, medidas o gráficas.</p>\n<p><strong>6. Conclusión</strong><br />Se interpretan los resultados obtenidos.</p>\n<p>Ejemplo:</p>\n<p>“La planta que recibió más luz creció más rápido.”<br /> <br /><strong>7. Comunicación de resultados</strong><br />Los científicos comparten sus descubrimientos mediante informes, artículos o presentaciones.</p>\n<p> </p>\n<p style=\"text-align: center;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/IbGtpup-1rE?t=14s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p style=\"text-align: center;\"></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778418886727-7t0minb6o</odePageId>
+  <odeParentPageId>page-1778412383931-eyrpdxgkn</odeParentPageId>
+  <pageName>actividades</pageName>
+  <odeNavStructureOrder>20</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778418886727-7t0minb6o</odePageId>
+      <odeBlockId>block-1778418898686-zpdybe7pa</odeBlockId>
+      <blockName>Rosco</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778418886727-7t0minb6o</odePageId>
+          <odeBlockId>block-1778418898686-zpdybe7pa</odeBlockId>
+          <odeIdeviceId>idevice-1778418898684-j7lv1jvwm</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rosco-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1778418898684-j7lv1jvwm" data-evaluationb="false" data-evaluationid="b5552089-fcfb-482b-93a4-7cf45a9d237a"></div><div class="rosco-version js-hidden">2</div><div class="rosco-instructions"><p>Observa las letras, identifica y rellena las palabras que faltan.</p></div><div class="rosco-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DD%F0%E1%F7%E0%E4%F3%B2%FE%F3%E1%B2%FE%F7%E6%E0%F3%E1%BE%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%B2%EB%B2%E0%F7%FE%FE%F7%FC%F3%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B2%E3%E7%F7%B2%F4%F3%FE%E6%F3%FC%BC%AE%BD%E2%AC%B0%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%F6%E7%E0%F3%E6%FB%FD%FC%D5%F3%FF%F7%B0%A8%A0%A6%A2%BE%B0%FC%E7%FF%F0%F7%E0%C6%E7%E0%FC%E1%B0%A8%A3%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D3%FCs%FE%FB%E1%FB%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D7%E1%E6%E7%F6%FB%FD%B2%F7%B2%FB%FC%E6%F7%E0%E2%E0%F7%E6%F3%F1%FBa%FC%B2%F6%F7%B2%FE%FD%E1%B2%E0%F7%E1%E7%FE%E6%F3%F6%FD%E1%B2%FD%F0%E6%F7%FC%FB%F6%FD%E1%B2%F7%FC%B2%FE%F3%B2%F7%EA%E2%F7%E0%FB%FF%F7%FC%E6%F3%F1%FBa%FC%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D1%FD%FC%F1%FE%E7%E1%FBa%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C0%F7%E1%E7%FE%E6%F3%F6%FD%B2%F4%FB%FC%F3%FE%B2%E3%E7%F7%B2%FB%FC%F6%FB%F1%F3%B2%E1%FB%B2%FE%F3%B2%FA%FB%E2a%E6%F7%E1%FB%E1%B2%E1%F7%B2%F1%FD%FC%F4%FB%E0%FF%F3%B2%FD%B2%E1%F7%B2%E0%F7%F1%FA%F3%E8%F3%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D7%EA%E2%F7%E0%FB%FF%F7%FC%E6%F3%F1%FBa%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%FB%E1%F7c%FD%B2%EB%B2%E0%F7%F3%FE%FB%E8%F3%F1%FBa%FC%B2%F6%F7%B2%E2%E0%E7%F7%F0%F3%E1%B2%F1%FD%FC%E6%E0%FD%FE%F3%F6%F3%E1%B2%E2%F3%E0%F3%B2%F1%FD%FF%E2%E0%FD%F0%F3%E0%B2%FE%F3%B2%FA%FB%E2a%E6%F7%E1%FB%E1%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DA%FB%E2a%E6%F7%E1%FB%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%FD%E1%FB%F0%FE%F7%B2%F7%EA%E2%FE%FB%F1%F3%F1%FBa%FC%B2%F3%B2%E7%FC%B2%F4%F7%FCa%FF%F7%FC%FD%B2%FD%F0%E1%F7%E0%E4%F3%F6%FD%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D9%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DE%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DE%F7%EB%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%F7%E1%F1%E0%FB%E2%F1%FBa%FC%B2%F6%F7%B2%E7%FC%B2%E2%F3%E6%E0a%FC%B2%F1%FD%FC%E1%E6%F3%FC%E6%F7%B2%E3%E7%F7%B2%FD%F1%E7%E0%E0%F7%B2%F7%FC%B2%FE%F3%B2%FC%F3%E6%E7%E0%F3%FE%F7%E8%F3%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DF%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DC%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0C%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DD%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%DD%F0%E1%F7%E0%E4%F3%F1%FBa%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C0%F7%F5%FB%E1%E6%E0%FD%B2%E1%FB%E1%E6%F7%FFs%E6%FB%F1%FD%B2%F6%F7%B2%E7%FC%B2%F4%F7%FCa%FF%F7%FC%FD%B2%FD%B2%FA%F7%F1%FA%FD%B2%FF%F7%F6%FB%F3%FC%E6%F7%B2%FE%FD%E1%B2%E1%F7%FC%E6%FB%F6%FD%E1%B2%FD%B2%FB%FC%E1%E6%E0%E7%FF%F7%FC%E6%FD%E1%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C2%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C2%E0%FD%F0%FE%F7%FF%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%E7%F7%E1%E6%FBa%FC%B2%E3%E7%F7%B2%E1%F7%B2%E2%FE%F3%FC%E6%F7%F3%B2%F3%B2%E2%F3%E0%E6%FB%E0%B2%F6%F7%B2%E7%FC%F3%B2%FD%F0%E1%F7%E0%E4%F3%F1%FBa%FC%B2%EB%B2%E3%E7%F7%B2%E1%F7%B2%E3%E7%FB%F7%E0%F7%B2%FB%FC%E4%F7%E1%E6%FB%F5%F3%E0%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C0%F7%E2%E0%FD%F6%E7%F1%FB%F0%FB%FE%FB%F6%F3%F6%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%F3%E2%F3%F1%FB%F6%F3%F6%B2%F6%F7%B2%E0%F7%E2%F7%E6%FB%E0%B2%E7%FC%B2%F7%EA%E2%F7%E0%FB%FF%F7%FC%E6%FD%B2%EB%B2%FD%F0%E6%F7%FC%F7%E0%B2%E0%F7%E1%E7%FE%E6%F3%F6%FD%E1%B2%E1%FB%FF%FB%FE%F3%E0%F7%E1%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%C6%F7%FD%E0%7F%F3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D7%EA%E2%FE%FB%F1%F3%F1%FBa%FC%B2%F3%FF%E2%FE%FB%F3%B2%EB%B2%F0%FB%F7%FC%B2%F4%E7%FC%F6%F3%FF%F7%FC%E6%F3%F6%F3%B2%E3%E7%F7%B2%E1%F7%B2%F3%E2%FD%EB%F3%B2%F7%FC%B2%FFh%FE%E6%FB%E2%FE%F7%E1%B2%F7%E4%FB%F6%F7%FC%F1%FB%F3%E1%B2%F7%EA%E2%F7%E0%FB%FF%F7%FC%E6%F3%FE%F7%E1%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%FE%F7%E6%E6%F7%E0%E1%B0%A8%B0%D3%D0%D1%D6%D7%D4%D5%DA%DB%D8%D9%DE%DF%DCC%DD%C2%C3%C0%C1%C6%C7%C4%C5%CA%CB%C8%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%FF%FD%F6%F7%D0%FD%F3%E0%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F0%A7%A7%A7%A0%A2%AA%AB%BF%F4%F1%F4%F0%BF%A6%AA%A0%F0%BF%AB%A1%F3%A6%BF%A5%F1%F4%A6%A7%F3%AB%F6%A0%A1%A5%F3%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%AA%A6%A3%AA%AA%AB%AA%A4%AA%A6%BF%F8%A5%FE%E4%A3%F8%E4%E5%FF%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%F3%F6%EB%B0%A8%B0-%C2%E0%F7%E2%F3%E0%F3%F6%FD%AD%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%F3%E2%E2%F7%FC%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%DC%F7%E5%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B2%FC%E7%F7%E4%F3%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%C5%FB%E6%FA%B0%A8%B0%D7%FF%E2%FB%F7%E8%F3%B2%E2%FD%E0%B2%B7%A3%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%F3%FB%FC%E6%B0%A8%B0%D1%FD%FC%E6%FB%F7%FC%F7%B2%FE%F3%B2%FE%F7%E6%E0%F3%B2%B7%A3%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%B0%A8%B0%C2%F3%E1%F3%E0%B2%F3%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B2%FD%E6%E0%F3%B2%E2%F3%E0%E6%FB%F6%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DA%F3%E1%B0%A8%B0%C6%FB%F7%FC%F7%B2%B7%A3%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%A0%B2%F4%F3%FE%FE%FD%E1%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B0%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DD%FC%F7%C0%FD%E7%FC%F6%B0%A8%B0%C7%FC%F3%B2%E4%E7%F7%FE%E6%F3%B0%BE%B0%FF%E1%F5%C6%FD%E5%C0%FD%E7%FC%F6%E1%B0%A8%B0%D6%FD%E1%B2%E4%E7%F7%FE%E6%F3%E1%B0%BE%B0%FF%E1%F5%DB%FF%F3%F5%F7%B0%A8%B0%DB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C1%FB%FC%B2%FB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%DC%FD%E6%DC%F7%E6%E5%FD%E0%F9%B0%A8%B0%D3%B2%F7%E1%E6%F7%B2%F8%E7%F7%F5%FD%B2%E1%FD%FE%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%F1%FD%FC%B2%F1%FD%FC%F7%EA%FBa%FC%B2%F3%B2%FB%FC%E6%F7%E0%FC%F7%E6%BC%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%DA%FB%F6%F7%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DD%F1%E7%FE%E6%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DF%FD%E4%F7%DD%FC%F7%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C5%FA%FB%E6%F7%D0%FD%F3%E0%F6%B0%A8%B0%C2%FB%E8%F3%E0%E0%F3%B2%F6%FB%F5%FB%E6%F3%FE%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C5%FD%E0%F6%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%D3%FE%FE%B0%A8%B0%C6%FD%F6%F3%E1%B0%BE%B0%FF%E1%F5%C7%FC%F3%FC%E1%E5%F7%E0%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FC%E6%F7%E1%E6%F3%E0%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%EF%EF</div><a href="#" class="js-hidden rosco-LinkImages">0</a><a href="#" class="js-hidden rosco-LinkImages">1</a><a href="#" class="js-hidden rosco-LinkImages">2</a><a href="#" class="js-hidden rosco-LinkImages">3</a><a href="#" class="js-hidden rosco-LinkImages">4</a><a href="#" class="js-hidden rosco-LinkImages">5</a><a href="#" class="js-hidden rosco-LinkImages">6</a><a href="#" class="js-hidden rosco-LinkImages">7</a><a href="#" class="js-hidden rosco-LinkImages">8</a><a href="#" class="js-hidden rosco-LinkImages">9</a><a href="#" class="js-hidden rosco-LinkImages">10</a><a href="#" class="js-hidden rosco-LinkImages">11</a><a href="#" class="js-hidden rosco-LinkImages">12</a><a href="#" class="js-hidden rosco-LinkImages">13</a><a href="#" class="js-hidden rosco-LinkImages">14</a><a href="#" class="js-hidden rosco-LinkImages">15</a><a href="#" class="js-hidden rosco-LinkImages">16</a><a href="#" class="js-hidden rosco-LinkImages">17</a><a href="#" class="js-hidden rosco-LinkImages">18</a><a href="#" class="js-hidden rosco-LinkImages">19</a><a href="#" class="js-hidden rosco-LinkImages">20</a><a href="#" class="js-hidden rosco-LinkImages">21</a><a href="#" class="js-hidden rosco-LinkImages">22</a><a href="#" class="js-hidden rosco-LinkImages">23</a><a href="#" class="js-hidden rosco-LinkImages">24</a><a href="#" class="js-hidden rosco-LinkImages">25</a><a href="#" class="js-hidden rosco-LinkImages">26</a><a href="#" class="js-hidden rosco-LinkAudios">0</a><a href="#" class="js-hidden rosco-LinkAudios">1</a><a href="#" class="js-hidden rosco-LinkAudios">2</a><a href="#" class="js-hidden rosco-LinkAudios">3</a><a href="#" class="js-hidden rosco-LinkAudios">4</a><a href="#" class="js-hidden rosco-LinkAudios">5</a><a href="#" class="js-hidden rosco-LinkAudios">6</a><a href="#" class="js-hidden rosco-LinkAudios">7</a><a href="#" class="js-hidden rosco-LinkAudios">8</a><a href="#" class="js-hidden rosco-LinkAudios">9</a><a href="#" class="js-hidden rosco-LinkAudios">10</a><a href="#" class="js-hidden rosco-LinkAudios">11</a><a href="#" class="js-hidden rosco-LinkAudios">12</a><a href="#" class="js-hidden rosco-LinkAudios">13</a><a href="#" class="js-hidden rosco-LinkAudios">14</a><a href="#" class="js-hidden rosco-LinkAudios">15</a><a href="#" class="js-hidden rosco-LinkAudios">16</a><a href="#" class="js-hidden rosco-LinkAudios">17</a><a href="#" class="js-hidden rosco-LinkAudios">18</a><a href="#" class="js-hidden rosco-LinkAudios">19</a><a href="#" class="js-hidden rosco-LinkAudios">20</a><a href="#" class="js-hidden rosco-LinkAudios">21</a><a href="#" class="js-hidden rosco-LinkAudios">22</a><a href="#" class="js-hidden rosco-LinkAudios">23</a><a href="#" class="js-hidden rosco-LinkAudios">24</a><a href="#" class="js-hidden rosco-LinkAudios">25</a><a href="#" class="js-hidden rosco-LinkAudios">26</a><div class="rosco-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412465521-stdno64da</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 3. Elaboración de hipótesis</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3. Elaboración de hipótesis</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 3. Elaboración de hipótesis</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412465521-stdno64da</odePageId>
+      <odeBlockId>block-1778412470420-1tmc71lpd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412465521-stdno64da</odePageId>
+          <odeBlockId>block-1778412470420-1tmc71lpd</odeBlockId>
+          <odeIdeviceId>idevice-1778412470419-8gt9tx4pd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Puesta en común y planteamiento de hipótesis sobre distintos fenómenos fisico químicos.</p>
+<p>Nos adentramos en las hipótesis. Aunque el nombre nos resulte algo extraño, estoy seguro de que hipotetizamos a diario. ¿Cómo? Vamos a ver el siguiente vídeo para entender mejor qué es una hipótesis:</p>
+<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/dtNhrBEBzaU" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Aquí tenemos algunas hipótesis que podemos utilizar para nuestro producto final. Si aún no habéis decidido sobre qué vais a investigar, esto os puede ayudar, sin embargo, si queréis investigar otro tema distinto, ¡mejor que mejor! ¡Hagamos Brain Storming!</p>
+<p>1. Temperatura y disolución<br />Hipótesis:<br />Si aumentamos la temperatura del agua, entonces el azúcar se disolverá más rápido.</p>
+<p> <br />2. Evaporación de líquidos<br />Hipótesis:<br />Si dejamos alcohol y agua en las mismas condiciones, el alcohol se evaporará más rápido que el agua.</p>
+<p> <br />3. Luz y crecimiento de plantas<br />Hipótesis:<br />Si una planta recibe más luz solar, entonces crecerá más rápido que otra que esté en la sombra.</p>
+<p> <br />4. Superficie y velocidad de fusión del hielo<br />Hipótesis:<br />Si el hielo está en una superficie metálica, entonces se derretirá más rápido que si está en madera.</p>
+<p> <br />5. Masa y flotación<br />Hipótesis:<br />Si un objeto tiene mayor densidad que el agua, entonces se hundirá.</p>
+<p> <br />6. Temperatura y dilatación del aire<br />Hipótesis:<br />Si calentamos el aire dentro de un globo, entonces el globo aumentará de tamaño.</p>
+<p> <br />7. Materiales y conductividad eléctrica<br />Hipótesis:<br />Si un material es metálico, entonces conducirá mejor la electricidad que un material plástico.</p>
+<p> <br />8.  Sal y punto de congelación<br />Hipótesis:<br />Si añadimos sal al agua, entonces tardará más en congelarse.</p>
+<p> <br />9. Reacciones químicas y temperatura<br />Hipótesis:<br />Si aumentamos la temperatura, entonces una reacción química ocurrirá más rápido.</p>
+<p> <br />10. Superficie y evaporación<br />Hipótesis:<br />Si un líquido está en una superficie más amplia, entonces se evaporará más rápido que si está en un recipiente estrecho.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412470419-8gt9tx4pd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Puesta en común y planteamiento de hipótesis sobre distintos fenómenos fisico químicos.</p>\n<p>Nos adentramos en las hipótesis. Aunque el nombre nos resulte algo extraño, estoy seguro de que hipotetizamos a diario. ¿Cómo? Vamos a ver el siguiente vídeo para entender mejor qué es una hipótesis:</p>\n<p style=\"text-align: center;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/dtNhrBEBzaU\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Aquí tenemos algunas hipótesis que podemos utilizar para nuestro producto final. Si aún no habéis decidido sobre qué vais a investigar, esto os puede ayudar, sin embargo, si queréis investigar otro tema distinto, ¡mejor que mejor! ¡Hagamos Brain Storming!</p>\n<p>1. Temperatura y disolución<br />Hipótesis:<br />Si aumentamos la temperatura del agua, entonces el azúcar se disolverá más rápido.</p>\n<p> <br />2. Evaporación de líquidos<br />Hipótesis:<br />Si dejamos alcohol y agua en las mismas condiciones, el alcohol se evaporará más rápido que el agua.</p>\n<p> <br />3. Luz y crecimiento de plantas<br />Hipótesis:<br />Si una planta recibe más luz solar, entonces crecerá más rápido que otra que esté en la sombra.</p>\n<p> <br />4. Superficie y velocidad de fusión del hielo<br />Hipótesis:<br />Si el hielo está en una superficie metálica, entonces se derretirá más rápido que si está en madera.</p>\n<p> <br />5. Masa y flotación<br />Hipótesis:<br />Si un objeto tiene mayor densidad que el agua, entonces se hundirá.</p>\n<p> <br />6. Temperatura y dilatación del aire<br />Hipótesis:<br />Si calentamos el aire dentro de un globo, entonces el globo aumentará de tamaño.</p>\n<p> <br />7. Materiales y conductividad eléctrica<br />Hipótesis:<br />Si un material es metálico, entonces conducirá mejor la electricidad que un material plástico.</p>\n<p> <br />8.  Sal y punto de congelación<br />Hipótesis:<br />Si añadimos sal al agua, entonces tardará más en congelarse.</p>\n<p> <br />9. Reacciones químicas y temperatura<br />Hipótesis:<br />Si aumentamos la temperatura, entonces una reacción química ocurrirá más rápido.</p>\n<p> <br />10. Superficie y evaporación<br />Hipótesis:<br />Si un líquido está en una superficie más amplia, entonces se evaporará más rápido que si está en un recipiente estrecho.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412536147-funcr311e</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 4. El laboratorio</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4. El laboratorio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 4. El laboratorio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412536147-funcr311e</odePageId>
+      <odeBlockId>block-1778412539613-0fd3qkgt5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412536147-funcr311e</odePageId>
+          <odeBlockId>block-1778412539613-0fd3qkgt5</odeBlockId>
+          <odeIdeviceId>idevice-1778412539612-vanrw4f74</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sesión vas a aprender qué es un laboratorio de Física y Química, cómo debemos comportarnos en él y cuáles son los instrumentos y herramientas más importantes que utilizamos para experimentar de forma segura.</p>
+<p> <br />¿Qué es un laboratorio?<br />Un laboratorio es un lugar donde los científicos realizan experimentos para comprobar ideas, estudiar fenómenos y descubrir cómo funciona la naturaleza.</p>
+<p>En el laboratorio de Física y Química trabajamos con:</p>
+<p>sustancias químicas, materiales de medición, aparatos de observación, y herramientas de experimentación. Por eso es muy importante seguir normas de seguridad.</p>
+<p> <br /><strong>Normas básicas de seguridad en el laboratorio</strong><br /></p>
+<ul>
+<li>Escuchar siempre al profesor o profesora.</li>
+<li>No tocar materiales sin permiso.</li>
+<li>No correr ni jugar dentro del laboratorio.</li>
+<li>Usar gafas de seguridad cuando sea necesario.</li>
+<li>Mantener el espacio limpio y ordenado.</li>
+<li>Tener cuidado con fuentes de calor o productos químicos.</li>
+</ul>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/6hTlQ2lP29c" allowfullscreen="allowfullscreen"></iframe> </p>
+<p><br /><strong>Instrumentos básicos del laboratorio</strong><br />A continuación, conocerás los instrumentos más importantes que usarás en 2.º ESO:</p>
+<p> <br />Vaso de precipitados<br />Se utiliza para mezclar, calentar o contener líquidos.</p>
+<p> Tubo de ensayo<br />Sirve para hacer pequeñas reacciones químicas.</p>
+<p>Mechero Bunsen<br />Se usa para calentar sustancias de forma controlada.</p>
+<p> Balanza<br />Sirve para medir la masa de los objetos.</p>
+<p> Termómetro<br />Permite medir la temperatura.</p>
+<p>Probeta<br />Se utiliza para medir el volumen de líquidos.</p>
+<p>Soporte universal<br />Se usa para sujetar otros instrumentos durante los experimentos.</p>
+<p> Embudo<br />Sirve para trasvasar líquidos sin derrames o para filtraciones.</p>
+<p></p>
+<p>Ejercicio 1. Identifica y busca en el laboratorio cada uno de los elementos de la imagen descritos anteriormente. <img src="{{context_path}}/content/resources/ChatGPT Image 10 may 2026, 15_49_28.png" width="1536" height="1024" alt="laboratorio" />Fuente: Chat GPT/ Generada por Miguel Muñoz Moya</p>
+<p></p>
+<p>Ejercicio 2: ¿Hay algún instrumento más además de los que hemos visto en el ejercicio anterior que se muestre en el sigueinte video?</p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/FkeLqHgJsB0" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412539612-vanrw4f74","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sesión vas a aprender qué es un laboratorio de Física y Química, cómo debemos comportarnos en él y cuáles son los instrumentos y herramientas más importantes que utilizamos para experimentar de forma segura.</p>\n<p> <br />¿Qué es un laboratorio?<br />Un laboratorio es un lugar donde los científicos realizan experimentos para comprobar ideas, estudiar fenómenos y descubrir cómo funciona la naturaleza.</p>\n<p>En el laboratorio de Física y Química trabajamos con:</p>\n<p>sustancias químicas, materiales de medición, aparatos de observación, y herramientas de experimentación. Por eso es muy importante seguir normas de seguridad.</p>\n<p> <br /><strong>Normas básicas de seguridad en el laboratorio</strong><br /></p>\n<ul>\n<li>Escuchar siempre al profesor o profesora.</li>\n<li>No tocar materiales sin permiso.</li>\n<li>No correr ni jugar dentro del laboratorio.</li>\n<li>Usar gafas de seguridad cuando sea necesario.</li>\n<li>Mantener el espacio limpio y ordenado.</li>\n<li>Tener cuidado con fuentes de calor o productos químicos.</li>\n</ul>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/6hTlQ2lP29c\" allowfullscreen=\"allowfullscreen\"></iframe> </p>\n<p><br /><strong>Instrumentos básicos del laboratorio</strong><br />A continuación, conocerás los instrumentos más importantes que usarás en 2.º ESO:</p>\n<p> <br />Vaso de precipitados<br />Se utiliza para mezclar, calentar o contener líquidos.</p>\n<p> Tubo de ensayo<br />Sirve para hacer pequeñas reacciones químicas.</p>\n<p>Mechero Bunsen<br />Se usa para calentar sustancias de forma controlada.</p>\n<p> Balanza<br />Sirve para medir la masa de los objetos.</p>\n<p> Termómetro<br />Permite medir la temperatura.</p>\n<p>Probeta<br />Se utiliza para medir el volumen de líquidos.</p>\n<p>Soporte universal<br />Se usa para sujetar otros instrumentos durante los experimentos.</p>\n<p> Embudo<br />Sirve para trasvasar líquidos sin derrames o para filtraciones.</p>\n<p></p>\n<p>Ejercicio 1. Identifica y busca en el laboratorio cada uno de los elementos de la imagen descritos anteriormente. <img src=\"{{context_path}}/content/resources/ChatGPT Image 10 may 2026, 15_49_28.png\" width=\"1536\" height=\"1024\" alt=\"laboratorio\" />Fuente: Chat GPT/ Generada por Miguel Muñoz Moya</p>\n<p></p>\n<p>Ejercicio 2: ¿Hay algún instrumento más además de los que hemos visto en el ejercicio anterior que se muestre en el sigueinte video?</p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/FkeLqHgJsB0\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412613778-n1c3s4a7h</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 5. Tratamiento de datos.</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5. Tratamiento de datos.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 5. Tratamiento de datos.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412613778-n1c3s4a7h</odePageId>
+      <odeBlockId>block-1778412617718-6w1bgem8b</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412613778-n1c3s4a7h</odePageId>
+          <odeBlockId>block-1778412617718-6w1bgem8b</odeBlockId>
+          <odeIdeviceId>idevice-1778412617717-f4nh6z9rf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: left;"><strong>Tratamiento de datos científicos: </strong>Elaboración de gráficas e interpretación de resultados<br /> <br />¿Qué vamos a aprender?<br /></p>
+<ul>
+<li>Organizar datos obtenidos en un experimento.</li>
+<li>Representar datos en tablas y gráficas sencillas.</li>
+<li>Interpretar los resultados de un experimento.</li>
+<li>Sacar conclusiones a partir de datos reales.</li>
+</ul>
+<p></p>
+<p>¿QUÉ ES UN DATO? </p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/3BOfXa8sdwQ?t=4s" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /> <br />¿Por qué es importante esta parte del método científico?<br />Cuando los científicos hacen un experimento, no solo observan lo que ocurre.</p>
+<ul>
+<li>Necesitan ordenar los datos</li>
+<li>Necesitan representarlos de forma visual<br /></li>
+<li>Necesitan interpretarlos para sacar conclusiones</li>
+</ul>
+<p>Sin esto, los datos no sirven de nada.</p>
+<p></p>
+<p>Let's do it!</p>
+<p> <br /><strong>1. Organización de datos: las tablas</strong><br />Cuando hacemos un experimento, anotamos los resultados en una tabla.</p>
+<p>Importante:</p>
+<ul>
+<li>Las tablas deben ser claras</li>
+<li>Deben tener unidades</li>
+<li>Deben estar ordenadas</li>
+</ul>
+<p> <br /><strong>2. Representación de datos: las gráficas</strong><br />Las gráficas nos ayudan a ver los resultados de forma visual.</p>
+<p>Tipos básicos de gráficas:</p>
+<ul>
+<li>Gráficas de barras</li>
+<li>Gráficas de líneas<br /> </li>
+</ul>
+<p> <br /><strong>Reglas básicas para hacer una gráfica:</strong></p>
+<ul>
+<li>Eje X → tiempo (días)</li>
+<li>Eje Y → lo que medimos (altura, temperatura…)</li>
+<li>Título claro</li>
+<li>Escalas ordenadas</li>
+</ul>
+<p></p>
+<p><strong>Actividades</strong></p>
+<p><strong>Ejercicio 1. Visualiza el vídeo y haz la gráfica con los datos que propone:</strong></p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/v-u_1ocdAKY" allowfullscreen="allowfullscreen"></iframe></p>
+<p><strong></strong></p>
+<p><strong>Ejercicio 2. Crea tu tabla</strong><br />Experimento: evaporación del agua</p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3149%;">Tiempo (min)<br /></td>
+<td style="width: 33.3149%;">Agua al sol (mg)<br /></td>
+<td style="width: 33.3149%;">Agua a la sombra (mg)</td>
+</tr>
+<tr>
+<td style="width: 33.3149%;">0</td>
+<td style="width: 33.3149%;"><br /></td>
+<td style="width: 33.3149%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3149%;">20</td>
+<td style="width: 33.3149%;"><br /></td>
+<td style="width: 33.3149%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3149%;">40</td>
+<td style="width: 33.3149%;"><br /></td>
+<td style="width: 33.3149%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 33.3149%;">60</td>
+<td style="width: 33.3149%;"><br /></td>
+<td style="width: 33.3149%;"></td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Responde:</p>
+<ol style="list-style-type: lower-alpha;">
+<li>¿Qué vaso se calienta más rápido?</li>
+<li>¿En qué momento hay más diferencia?</li>
+<li>¿Qué conclusión puedes sacar?</li>
+<li>Elabora una gráfica con los datos obtenidos</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412617717-f4nh6z9rf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: left;\"><strong>Tratamiento de datos científicos: </strong>Elaboración de gráficas e interpretación de resultados<br /> <br />¿Qué vamos a aprender?<br /></p>\n<ul>\n<li>Organizar datos obtenidos en un experimento.</li>\n<li>Representar datos en tablas y gráficas sencillas.</li>\n<li>Interpretar los resultados de un experimento.</li>\n<li>Sacar conclusiones a partir de datos reales.</li>\n</ul>\n<p></p>\n<p>¿QUÉ ES UN DATO? </p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/3BOfXa8sdwQ?t=4s\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /> <br />¿Por qué es importante esta parte del método científico?<br />Cuando los científicos hacen un experimento, no solo observan lo que ocurre.</p>\n<ul>\n<li>Necesitan ordenar los datos</li>\n<li>Necesitan representarlos de forma visual<br /></li>\n<li>Necesitan interpretarlos para sacar conclusiones</li>\n</ul>\n<p>Sin esto, los datos no sirven de nada.</p>\n<p></p>\n<p>Let's do it!</p>\n<p> <br /><strong>1. Organización de datos: las tablas</strong><br />Cuando hacemos un experimento, anotamos los resultados en una tabla.</p>\n<p>Importante:</p>\n<ul>\n<li>Las tablas deben ser claras</li>\n<li>Deben tener unidades</li>\n<li>Deben estar ordenadas</li>\n</ul>\n<p> <br /><strong>2. Representación de datos: las gráficas</strong><br />Las gráficas nos ayudan a ver los resultados de forma visual.</p>\n<p>Tipos básicos de gráficas:</p>\n<ul>\n<li>Gráficas de barras</li>\n<li>Gráficas de líneas<br /> </li>\n</ul>\n<p> <br /><strong>Reglas básicas para hacer una gráfica:</strong></p>\n<ul>\n<li>Eje X → tiempo (días)</li>\n<li>Eje Y → lo que medimos (altura, temperatura…)</li>\n<li>Título claro</li>\n<li>Escalas ordenadas</li>\n</ul>\n<p></p>\n<p><strong>Actividades</strong></p>\n<p><strong>Ejercicio 1. Visualiza el vídeo y haz la gráfica con los datos que propone:</strong></p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/v-u_1ocdAKY\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><strong></strong></p>\n<p><strong>Ejercicio 2. Crea tu tabla</strong><br />Experimento: evaporación del agua</p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.3149%;\">Tiempo (min)<br /></td>\n<td style=\"width: 33.3149%;\">Agua al sol (mg)<br /></td>\n<td style=\"width: 33.3149%;\">Agua a la sombra (mg)</td>\n</tr>\n<tr>\n<td style=\"width: 33.3149%;\">0</td>\n<td style=\"width: 33.3149%;\"><br /></td>\n<td style=\"width: 33.3149%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3149%;\">20</td>\n<td style=\"width: 33.3149%;\"><br /></td>\n<td style=\"width: 33.3149%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3149%;\">40</td>\n<td style=\"width: 33.3149%;\"><br /></td>\n<td style=\"width: 33.3149%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 33.3149%;\">60</td>\n<td style=\"width: 33.3149%;\"><br /></td>\n<td style=\"width: 33.3149%;\"></td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<p>Responde:</p>\n<ol style=\"list-style-type: lower-alpha;\">\n<li>¿Qué vaso se calienta más rápido?</li>\n<li>¿En qué momento hay más diferencia?</li>\n<li>¿Qué conclusión puedes sacar?</li>\n<li>Elabora una gráfica con los datos obtenidos</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412656143-ne0f1vxdj</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 6. Divulgación</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6. Divulgación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 6. Divulgación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412656143-ne0f1vxdj</odePageId>
+      <odeBlockId>block-1778412661048-bwu9uuhb6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412656143-ne0f1vxdj</odePageId>
+          <odeBlockId>block-1778412661048-bwu9uuhb6</odeBlockId>
+          <odeIdeviceId>idevice-1778412661046-04s22qu5s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Elaboramos nuestro póster científico</strong><br /> <br />En esta sesión aprenderás a:</p>
+<ul>
+<li>Elaborar un póster científico sencillo.</li>
+<li>Organizar información científica de forma visual.</li>
+<li>Explicar claramente vuestro experimento.</li>
+<li>Comunicar resultados utilizando imágenes, tablas y gráficas.</li>
+<li>Revisar si vuestro póster está correctamente estructurado.<br /> </li>
+</ul>
+<p><strong> ¿Qué es un póster científico? </strong>Un póster científico es una presentación visual que utilizan los científicos para explicar sus investigaciones de manera clara, resumida y atractiva.</p>
+<p>En un póster se muestran:</p>
+<ul>
+<li>La pregunta de investigación</li>
+<li>La hipótesis</li>
+<li>El experimento</li>
+<li>Los resultados</li>
+<li>Las conclusiones</li>
+</ul>
+<p> <br /><strong>¿Por qué usamos pósteres científicos?</strong><br />Porque permiten: explicar información de forma visual, resumir investigaciones, comunicar resultados rápidamente, y presentar proyectos en congresos científicos.</p>
+<p></p>
+<p style="text-align: center;"><iframe width="560" height="314" src="https://www.youtube.com/embed/xDfs3BFK7_k" allowfullscreen="allowfullscreen"></iframe><br /> <br /><strong></strong></p>
+<p style="text-align: left;"><strong>PARTES DE UN PÓSTER CIENTÍFICO</strong><br /> <br /><strong>1. TÍTULO</strong><br />Debe ser claro, corto y relacionado con la investigación.<br /> <br /><strong>2. INTRODUCCIÓN</strong><br />Aquí explicamos qué queremos investigar y por qué es interesante.<br /> <br /><strong>3. HIPÓTESIS</strong><br />La hipótesis es nuestra posible respuesta antes de experimentar.</p>
+<p><strong>4. MATERIALES</strong><br />Debemos escribir qué hemos utilizado.</p>
+<p><strong>5. PROCEDIMIENTO</strong><br />Explicamos los pasos del experimento.</p>
+<p><strong>6. RESULTADOS</strong><br /></p>
+<ul>
+<li>Tablas</li>
+<li>Gráficas</li>
+<li>Fotografías</li>
+</ul>
+<p><strong>7. CONCLUSIONES</strong></p>
+<p>Qué hemos descubierto y si la hipótesis era correcta.<br /> <br /></p>
+<p><strong>Consejos para un buen póster:</strong><br /></p>
+<ul>
+<li>Usa poco texto<br /></li>
+<li>Utiliza títulos grandes<br /></li>
+<li>Añade imágenes y colores<br /></li>
+<li>Mantén el orden<br /></li>
+<li>Usa gráficas claras<br /></li>
+<li>Revisa la ortografía</li>
+</ul>
+<p> <br /><strong>Herramientas digitales</strong><br /></p>
+<p>Canva<br />Google Slides<br />PowerPoint</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/0813148d-d2db-4368-a9c6-76cef63f623c.png" width="743" height="1052" alt="poster ejemplo" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412661046-04s22qu5s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Elaboramos nuestro póster científico</strong><br /> <br />En esta sesión aprenderás a:</p>\n<ul>\n<li>Elaborar un póster científico sencillo.</li>\n<li>Organizar información científica de forma visual.</li>\n<li>Explicar claramente vuestro experimento.</li>\n<li>Comunicar resultados utilizando imágenes, tablas y gráficas.</li>\n<li>Revisar si vuestro póster está correctamente estructurado.<br /> </li>\n</ul>\n<p><strong> ¿Qué es un póster científico? </strong>Un póster científico es una presentación visual que utilizan los científicos para explicar sus investigaciones de manera clara, resumida y atractiva.</p>\n<p>En un póster se muestran:</p>\n<ul>\n<li>La pregunta de investigación</li>\n<li>La hipótesis</li>\n<li>El experimento</li>\n<li>Los resultados</li>\n<li>Las conclusiones</li>\n</ul>\n<p> <br /><strong>¿Por qué usamos pósteres científicos?</strong><br />Porque permiten: explicar información de forma visual, resumir investigaciones, comunicar resultados rápidamente, y presentar proyectos en congresos científicos.</p>\n<p></p>\n<p style=\"text-align: center;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/xDfs3BFK7_k\" allowfullscreen=\"allowfullscreen\"></iframe><br /> <br /><strong></strong></p>\n<p style=\"text-align: left;\"><strong>PARTES DE UN PÓSTER CIENTÍFICO</strong><br /> <br /><strong>1. TÍTULO</strong><br />Debe ser claro, corto y relacionado con la investigación.<br /> <br /><strong>2. INTRODUCCIÓN</strong><br />Aquí explicamos qué queremos investigar y por qué es interesante.<br /> <br /><strong>3. HIPÓTESIS</strong><br />La hipótesis es nuestra posible respuesta antes de experimentar.</p>\n<p><strong>4. MATERIALES</strong><br />Debemos escribir qué hemos utilizado.</p>\n<p><strong>5. PROCEDIMIENTO</strong><br />Explicamos los pasos del experimento.</p>\n<p><strong>6. RESULTADOS</strong><br /></p>\n<ul>\n<li>Tablas</li>\n<li>Gráficas</li>\n<li>Fotografías</li>\n</ul>\n<p><strong>7. CONCLUSIONES</strong></p>\n<p>Qué hemos descubierto y si la hipótesis era correcta.<br /> <br /></p>\n<p><strong>Consejos para un buen póster:</strong><br /></p>\n<ul>\n<li>Usa poco texto<br /></li>\n<li>Utiliza títulos grandes<br /></li>\n<li>Añade imágenes y colores<br /></li>\n<li>Mantén el orden<br /></li>\n<li>Usa gráficas claras<br /></li>\n<li>Revisa la ortografía</li>\n</ul>\n<p> <br /><strong>Herramientas digitales</strong><br /></p>\n<p>Canva<br />Google Slides<br />PowerPoint</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/0813148d-d2db-4368-a9c6-76cef63f623c.png\" width=\"743\" height=\"1052\" alt=\"poster ejemplo\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412693798-qpav5d9lw</odePageId>
+  <odeParentPageId>page-1778411234306-aei9pjbe4</odeParentPageId>
+  <pageName>Sesión 7-8. Presentación y evaluación</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 7-8. Presentación y evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 7-8. Presentación y evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412693798-qpav5d9lw</odePageId>
+      <odeBlockId>block-1778412696503-5k21pyokz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412693798-qpav5d9lw</odePageId>
+          <odeBlockId>block-1778412696503-5k21pyokz</odeBlockId>
+          <odeIdeviceId>idevice-1778412696502-mdrdgh8vl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos al Congreso Científico. Ha llegado el momento de presentar vuestra investigación. Durante las últimas sesiones os habéis convertido en auténticos científicos y científicas.</p>
+<p>Habéis:</p>
+<ul>
+<li>formulado hipótesis<br /></li>
+<li>realizado experimentos<br /></li>
+<li>recogido datos<br /></li>
+<li>elaborado gráficas<br /></li>
+<li>diseñado un póster científico</li>
+</ul>
+<p>Ahora compartiréis vuestros descubrimientos con el resto de la clase.</p>
+<p> <br /><strong>Objetivos de esta sesión</strong><br /></p>
+<ul>
+<li>Comunicar resultados científicos<br /></li>
+<li>hablar en público<br /></li>
+<li>explicar un experimento<br /></li>
+<li>defender conclusiones<br /></li>
+<li>escuchar críticamente a otros grupos.<br /></li>
+</ul>
+<p>Uso del póster científico<br />Durante la exposición usaréis vuestro póster como apoyo visual.</p>
+<p>El póster debe ayudar a explicar ideas, mostrar resultados y facilitar la comprensión.</p>
+<p> <br /><strong>CONSEJOS PARA HABLAR EN PÚBLICO</strong><br /></p>
+<ul>
+<li>Hablar despacio<br /></li>
+<li>Vocalizar<br /></li>
+<li>Mirar al público<br /></li>
+<li>Repartir intervenciones<br /></li>
+<li>No leer todo el tiempo<br /></li>
+<li>Señalar gráficas e imágenes</li>
+</ul>
+<p> <br /><strong>ERRORES QUE DEBEMOS EVITAR</strong><br /></p>
+<ul>
+<li>Hablar demasiado rápido<br /></li>
+<li>Leer continuamente<br /></li>
+<li>Dar la espalda a la clase<br /></li>
+<li>Explicar solo una persona<br /></li>
+<li>No mirar al público</li>
+</ul>
+<p><br /></p>
+<p><strong>RÚBRICA PÓSTER</strong></p>
+<table border="1" style="width: 100%; height: 246px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 24.9769%; height: 33px;"><br /></td>
+<td style="width: 24.9769%; height: 33px;"><strong>Mejorable</strong></td>
+<td style="width: 24.9769%; height: 33px;"><strong>Adecuado</strong> </td>
+<td style="width: 24.9769%; height: 33px;"><strong>Excelente</strong></td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9769%; height: 57px;">Estructura del póster</td>
+<td style="width: 24.9769%; height: 57px;">Faltan partes importantes</td>
+<td style="width: 24.9769%; height: 57px;">Tiene casi todas las partes</td>
+<td style="width: 24.9769%; height: 57px;">Tiene todas las partes bien organizadas</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 24.9769%; height: 57px;">Contenido</td>
+<td style="width: 24.9769%; height: 57px;">Hay errores importantes</td>
+<td style="width: 24.9769%; height: 57px;">La información es correcta</td>
+<td style="width: 24.9769%; height: 57px;">La información es clara y bien organizada</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9769%; height: 33px;">Resultados y gráficas</td>
+<td style="width: 24.9769%; height: 33px;">No se entienden</td>
+<td style="width: 24.9769%; height: 33px;">Se entienden parcialmente</td>
+<td style="width: 24.9769%; height: 33px;">Son claros y están bien representados</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9769%; height: 33px;">Diseño visual</td>
+<td style="width: 24.9769%; height: 33px;">Desordenado o difícil de leer</td>
+<td style="width: 24.9769%; height: 33px;">Correcto</td>
+<td style="width: 24.9769%; height: 33px;">Visual y atractivo</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 24.9769%; height: 33px;">Trabajo en equipo</td>
+<td style="width: 24.9769%; height: 33px;">Participación desigual</td>
+<td style="width: 24.9769%; height: 33px;">Participan casi todos</td>
+<td style="width: 24.9769%; height: 33px;">Todos participan igual</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><strong>Autoevaluación</strong></p>
+<p>Indica SI, NO, A VECES:</p>
+<p>Comprendo las partes de un póster científico<br />Sé explicar nuestro experimento<br />He ayudado a mi grupo <br />Comprendo los resultados obtenidos <br />Nuestro póster está ordenado y claro</p>
+<p><strong>Coevaluación</strong></p>
+<p>El póster del otro grupo:<br /></p>
+<ul>
+<li>Tiene un título claro<br /></li>
+<li>Explica bien el experimento<br /></li>
+<li>Incluye gráficas o imágenes<br /></li>
+<li>Presenta conclusiones claras<br /></li>
+<li>Es fácil de entender</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412696502-mdrdgh8vl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos al Congreso Científico. Ha llegado el momento de presentar vuestra investigación. Durante las últimas sesiones os habéis convertido en auténticos científicos y científicas.</p>\n<p>Habéis:</p>\n<ul>\n<li>formulado hipótesis<br /></li>\n<li>realizado experimentos<br /></li>\n<li>recogido datos<br /></li>\n<li>elaborado gráficas<br /></li>\n<li>diseñado un póster científico</li>\n</ul>\n<p>Ahora compartiréis vuestros descubrimientos con el resto de la clase.</p>\n<p> <br /><strong>Objetivos de esta sesión</strong><br /></p>\n<ul>\n<li>Comunicar resultados científicos<br /></li>\n<li>hablar en público<br /></li>\n<li>explicar un experimento<br /></li>\n<li>defender conclusiones<br /></li>\n<li>escuchar críticamente a otros grupos.<br /></li>\n</ul>\n<p>Uso del póster científico<br />Durante la exposición usaréis vuestro póster como apoyo visual.</p>\n<p>El póster debe ayudar a explicar ideas, mostrar resultados y facilitar la comprensión.</p>\n<p> <br /><strong>CONSEJOS PARA HABLAR EN PÚBLICO</strong><br /></p>\n<ul>\n<li>Hablar despacio<br /></li>\n<li>Vocalizar<br /></li>\n<li>Mirar al público<br /></li>\n<li>Repartir intervenciones<br /></li>\n<li>No leer todo el tiempo<br /></li>\n<li>Señalar gráficas e imágenes</li>\n</ul>\n<p> <br /><strong>ERRORES QUE DEBEMOS EVITAR</strong><br /></p>\n<ul>\n<li>Hablar demasiado rápido<br /></li>\n<li>Leer continuamente<br /></li>\n<li>Dar la espalda a la clase<br /></li>\n<li>Explicar solo una persona<br /></li>\n<li>No mirar al público</li>\n</ul>\n<p><br /></p>\n<p><strong>RÚBRICA PÓSTER</strong></p>\n<table border=\"1\" style=\"width: 100%; height: 246px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9769%; height: 33px;\"><br /></td>\n<td style=\"width: 24.9769%; height: 33px;\"><strong>Mejorable</strong></td>\n<td style=\"width: 24.9769%; height: 33px;\"><strong>Adecuado</strong> </td>\n<td style=\"width: 24.9769%; height: 33px;\"><strong>Excelente</strong></td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9769%; height: 57px;\">Estructura del póster</td>\n<td style=\"width: 24.9769%; height: 57px;\">Faltan partes importantes</td>\n<td style=\"width: 24.9769%; height: 57px;\">Tiene casi todas las partes</td>\n<td style=\"width: 24.9769%; height: 57px;\">Tiene todas las partes bien organizadas</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 24.9769%; height: 57px;\">Contenido</td>\n<td style=\"width: 24.9769%; height: 57px;\">Hay errores importantes</td>\n<td style=\"width: 24.9769%; height: 57px;\">La información es correcta</td>\n<td style=\"width: 24.9769%; height: 57px;\">La información es clara y bien organizada</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9769%; height: 33px;\">Resultados y gráficas</td>\n<td style=\"width: 24.9769%; height: 33px;\">No se entienden</td>\n<td style=\"width: 24.9769%; height: 33px;\">Se entienden parcialmente</td>\n<td style=\"width: 24.9769%; height: 33px;\">Son claros y están bien representados</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9769%; height: 33px;\">Diseño visual</td>\n<td style=\"width: 24.9769%; height: 33px;\">Desordenado o difícil de leer</td>\n<td style=\"width: 24.9769%; height: 33px;\">Correcto</td>\n<td style=\"width: 24.9769%; height: 33px;\">Visual y atractivo</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 24.9769%; height: 33px;\">Trabajo en equipo</td>\n<td style=\"width: 24.9769%; height: 33px;\">Participación desigual</td>\n<td style=\"width: 24.9769%; height: 33px;\">Participan casi todos</td>\n<td style=\"width: 24.9769%; height: 33px;\">Todos participan igual</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><strong>Autoevaluación</strong></p>\n<p>Indica SI, NO, A VECES:</p>\n<p>Comprendo las partes de un póster científico<br />Sé explicar nuestro experimento<br />He ayudado a mi grupo <br />Comprendo los resultados obtenidos <br />Nuestro póster está ordenado y claro</p>\n<p><strong>Coevaluación</strong></p>\n<p>El póster del otro grupo:<br /></p>\n<ul>\n<li>Tiene un título claro<br /></li>\n<li>Explica bien el experimento<br /></li>\n<li>Incluye gráficas o imágenes<br /></li>\n<li>Presenta conclusiones claras<br /></li>\n<li>Es fácil de entender</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412788298-61412xdoc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Medidas de atención a la diversidad y DUA</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Medidas de atención a la diversidad y DUA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412788298-61412xdoc</odePageId>
+      <odeBlockId>block-1778426457527-qnnl9t6d1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412788298-61412xdoc</odePageId>
+          <odeBlockId>block-1778426457527-qnnl9t6d1</odeBlockId>
+          <odeIdeviceId>idevice-1778426457526-kc2rzzomh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Estas medidas se aplican en contextos estandarizados, donde el currículo se mantiene prácticamente inalterado. Con el objetivo de atender a la diversidad de niveles del alumnado, se implementan respuestas diferenciadas. Para ello, se recurre de manera constante a los principios y pautas del Diseño Universalpara el Aprendizaje (DUA), que ofrecen un marco de referencia y una perspectiva adaptable a cualquier componente curricular. El DUA se configura como una herramienta inclusiva que favorece la presencia, participación y progreso de todo el alumnado. Esta aproximación implica identificar y analizar las barreras que pueden surgir en las distintas fases del proceso de enseñanza, aplicando metodologías orientadas a minimizarlas para garantizar un acceso pleno al currículo y propiciar un desarrollo integral. En definitiva, se trata de atender a la diversidad de todos los estudiantes mediante la aplicación de estos principios y directrices del DUA.<br /></p>
+<p style="text-align: justify;"><strong>Principio I. Proporcionar múltiples formas de representación. Pautas:</strong><br />1. Proporcionar diferentes opciones para percibir la información.<br />2. Proporcionar múltiples opciones para el lenguaje y los símbolos.<br />3. Proporcionar opciones para la comprensión.</p>
+<p style="text-align: justify;"><br /><strong>Principio II. Proporcionar múltiples formas de acción y expresión. Pautas:</strong><br />4. Proporcionar múltiples medios físicos de acción.<br />5. Proporcionar opciones para la expresión y hacer fluida la comunicación.<br />6. Proporcionar opciones para las funciones ejecutivas.</p>
+<p style="text-align: justify;"><br /><strong>Principio III. Proporcionar múltiples formas de implicación. Pautas:</strong><br />7. Proporcionar opciones para captar el interés.<br />8. Proporcionar opciones para mantener el esfuerzo y la persistencia.<br />9. Proporcionar opciones para la autorregulación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426457526-kc2rzzomh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Estas medidas se aplican en contextos estandarizados, donde el currículo se mantiene prácticamente inalterado. Con el objetivo de atender a la diversidad de niveles del alumnado, se implementan respuestas diferenciadas. Para ello, se recurre de manera constante a los principios y pautas del Diseño Universalpara el Aprendizaje (DUA), que ofrecen un marco de referencia y una perspectiva adaptable a cualquier componente curricular. El DUA se configura como una herramienta inclusiva que favorece la presencia, participación y progreso de todo el alumnado. Esta aproximación implica identificar y analizar las barreras que pueden surgir en las distintas fases del proceso de enseñanza, aplicando metodologías orientadas a minimizarlas para garantizar un acceso pleno al currículo y propiciar un desarrollo integral. En definitiva, se trata de atender a la diversidad de todos los estudiantes mediante la aplicación de estos principios y directrices del DUA.<br /></p>\n<p style=\"text-align: justify;\"><strong>Principio I. Proporcionar múltiples formas de representación. Pautas:</strong><br />1. Proporcionar diferentes opciones para percibir la información.<br />2. Proporcionar múltiples opciones para el lenguaje y los símbolos.<br />3. Proporcionar opciones para la comprensión.</p>\n<p style=\"text-align: justify;\"><br /><strong>Principio II. Proporcionar múltiples formas de acción y expresión. Pautas:</strong><br />4. Proporcionar múltiples medios físicos de acción.<br />5. Proporcionar opciones para la expresión y hacer fluida la comunicación.<br />6. Proporcionar opciones para las funciones ejecutivas.</p>\n<p style=\"text-align: justify;\"><br /><strong>Principio III. Proporcionar múltiples formas de implicación. Pautas:</strong><br />7. Proporcionar opciones para captar el interés.<br />8. Proporcionar opciones para mantener el esfuerzo y la persistencia.<br />9. Proporcionar opciones para la autorregulación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778412812503-pxnwapf7h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Evaluación</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778412812503-pxnwapf7h</odePageId>
+      <odeBlockId>block-1778426583378-tb5ao7qyg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778412812503-pxnwapf7h</odePageId>
+          <odeBlockId>block-1778426583378-tb5ao7qyg</odeBlockId>
+          <odeIdeviceId>idevice-1778426583377-b2m0fhoxa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Criterios de evaluación, evidencias instrumentos de evaluación e indicadores de logro utilizados en la evaluación de la situación de aprendizaje "En la piel de un científico"</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p><img src="{{context_path}}/content/resources/mceclip1.png" width="950" height="201" /></p>
+<p><img src="{{context_path}}/content/resources/mceclip2.png" /></p>
+<p><strong>¿Qué vamos a evaluar?</strong></p>
+<p>Durante la SdA se evaluarán los c<strong>riterios de evaluación</strong> en los que se indica si el alumnado es capaz de:</p>
+<ul>
+<li>aplicar el método científico<br /></li>
+<li>formular hipótesis<br /></li>
+<li>diseñar experimentos<br /></li>
+<li>interpretar resultados<br /></li>
+<li>comunicar información científica<br /></li>
+<li>trabajar cooperativamente</li>
+<li>utilizar herramientas digitales de forma adecuada.</li>
+</ul>
+<p><br /></p>
+<p><strong>Instrumentos de evaluación</strong><br /> <br /><strong>1. Observación directa</strong><br /></p>
+<p>¿Qué se evalúa?<br /></p>
+<ul>
+<li>Participación en clase.<br /></li>
+<li>Trabajo cooperativo.<br /></li>
+<li>Uso correcto del material.<br /></li>
+<li>Actitud científica.<br /></li>
+<li>Respeto de normas del laboratorio.<br /></li>
+</ul>
+<p>¿Cuándo se utiliza? Durante todas las sesiones prácticas y cooperativas.</p>
+<p><strong>2. Rúbricas y lista de cotejo</strong></p>
+<p>El producto final se evaluará por el profesor mediante la rúbrica y lista de cotejo expuesta en la sesión 7-8 de la secuenciación didáctica.</p>
+<p><br /></p>
+<p><strong>Evaluación competencial</strong><br />La evaluación se realizará tomando como referencia:</p>
+<ul>
+<li>Criterios de evaluación<br /></li>
+<li>Competencias específicas<br /></li>
+<li>Saberes básicos</li>
+</ul>
+<p>establecidos en la Programación Didáctica.</p>
+<p><br /></p>
+<p><strong>Evaluación formativa y retroalimentación</strong><br />La evaluación no tendrá únicamente una finalidad calificadora.</p>
+<p>También servirá para:</p>
+<ul>
+<li>detectar dificultades<br /></li>
+<li>adaptar la enseñanza<br /></li>
+<li>reforzar contenidos<br /></li>
+<li>mejorar el aprendizaje<br /></li>
+<li>fomentar la reflexión del alumnado sobre su propio progreso</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426583377-b2m0fhoxa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Criterios de evaluación, evidencias instrumentos de evaluación e indicadores de logro utilizados en la evaluación de la situación de aprendizaje \"En la piel de un científico\"</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" width=\"950\" height=\"201\" /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip2.png\" /></p>\n<p><strong>¿Qué vamos a evaluar?</strong></p>\n<p>Durante la SdA se evaluarán los c<strong>riterios de evaluación</strong> en los que se indica si el alumnado es capaz de:</p>\n<ul>\n<li>aplicar el método científico<br /></li>\n<li>formular hipótesis<br /></li>\n<li>diseñar experimentos<br /></li>\n<li>interpretar resultados<br /></li>\n<li>comunicar información científica<br /></li>\n<li>trabajar cooperativamente</li>\n<li>utilizar herramientas digitales de forma adecuada.</li>\n</ul>\n<p><br /></p>\n<p><strong>Instrumentos de evaluación</strong><br /> <br /><strong>1. Observación directa</strong><br /></p>\n<p>¿Qué se evalúa?<br /></p>\n<ul>\n<li>Participación en clase.<br /></li>\n<li>Trabajo cooperativo.<br /></li>\n<li>Uso correcto del material.<br /></li>\n<li>Actitud científica.<br /></li>\n<li>Respeto de normas del laboratorio.<br /></li>\n</ul>\n<p>¿Cuándo se utiliza? Durante todas las sesiones prácticas y cooperativas.</p>\n<p><strong>2. Rúbricas y lista de cotejo</strong></p>\n<p>El producto final se evaluará por el profesor mediante la rúbrica y lista de cotejo expuesta en la sesión 7-8 de la secuenciación didáctica.</p>\n<p><br /></p>\n<p><strong>Evaluación competencial</strong><br />La evaluación se realizará tomando como referencia:</p>\n<ul>\n<li>Criterios de evaluación<br /></li>\n<li>Competencias específicas<br /></li>\n<li>Saberes básicos</li>\n</ul>\n<p>establecidos en la Programación Didáctica.</p>\n<p><br /></p>\n<p><strong>Evaluación formativa y retroalimentación</strong><br />La evaluación no tendrá únicamente una finalidad calificadora.</p>\n<p>También servirá para:</p>\n<ul>\n<li>detectar dificultades<br /></li>\n<li>adaptar la enseñanza<br /></li>\n<li>reforzar contenidos<br /></li>\n<li>mejorar el aprendizaje<br /></li>\n<li>fomentar la reflexión del alumnado sobre su propio progreso</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778427845626-q38wgycls</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Licencias y seguridad</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Licencias y seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778427845626-q38wgycls</odePageId>
+      <odeBlockId>block-1778427887018-8rxbvxtal</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778427845626-q38wgycls</odePageId>
+          <odeBlockId>block-1778427887018-8rxbvxtal</odeBlockId>
+          <odeIdeviceId>idevice-1778427887017-lyncxqsqd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura desde 2026-05-10 17-44-42.png" width="629" height="893" alt="licencias y seguridad" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778427887017-lyncxqsqd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura desde 2026-05-10 17-44-42.png\" width=\"629\" height=\"893\" alt=\"licencias y seguridad\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778428813605-0g967yhrh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Créditos</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778428813605-0g967yhrh</odePageId>
+      <odeBlockId>block-1778428816353-383ytlxdm</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778428813605-0g967yhrh</odePageId>
+          <odeBlockId>block-1778428816353-383ytlxdm</odeBlockId>
+          <odeIdeviceId>idevice-1778428816352-g12olz4qe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong></p>
+<p>Autor: Miguel Muñoz Moya<br />Materia: Física y Química<br />Nivel educativo: 2.º Educación Secundaria Obligatoria (ESO)<br />Herramienta de creación: eXeLearning 3</p>
+<p><br /></p>
+<p><strong>Descripción</strong></p>
+<p>Este recurso educativo digital ha sido diseñado como una Situación de Aprendizaje para la materia de Física y Química de 2.º ESO.</p>
+<p>El proyecto introduce al alumnado en el método científico mediante actividades prácticas, experimentales y cooperativas, fomentando el pensamiento crítico, la competencia digital y la alfabetización científica.</p>
+<p>A lo largo de la situación de aprendizaje, el alumnado desarrolla investigaciones sencillas, interpreta resultados experimentales y comunica sus conclusiones mediante informes, pósteres científicos y exposiciones orales.</p>
+<p><strong>Licencias</strong></p>
+<p>Este recurso se comparte bajo licencia:</p>
+<p><strong>Creative Commons</strong><br />CC BY-SA 4.0<br /></p>
+<p>Se permite:</p>
+<ul>
+<li>compartir,<br /></li>
+<li>copiar,<br /></li>
+<li>adaptar,<br /></li>
+<li>y reutilizar el material,<br /></li>
+</ul>
+<p>siempre que:</p>
+<ul>
+<li>se reconozca la autoría,<br /></li>
+<li>y las obras derivadas se compartan con la misma licencia.</li>
+</ul>
+<p><strong>Recursos y materiales utilizados</strong><br />Las imágenes, iconos y recursos multimedia utilizados en este proyecto pertenecen a sus respectivos autores y se han utilizado con fines educativos respetando sus licencias de uso.</p>
+<p>Herramientas utilizadas:</p>
+<ul>
+<li>eXeLearning 3<br /></li>
+<li>Canva<br /></li>
+<li>Google Forms<br /></li>
+<li>Google Drive<br /></li>
+<li>Recursos educativos abiertos (REA)</li>
+</ul>
+<p><br /></p>
+<p><a href="https://drive.google.com/file/d/1-H7GnU8DVVF8y_abOQEN3j4bpTn0ozlN/view?usp=sharing" title="">DESCARGAR ARCHIVO EDITABLE (.elp)</a></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778428816352-g12olz4qe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong></p>\n<p>Autor: Miguel Muñoz Moya<br />Materia: Física y Química<br />Nivel educativo: 2.º Educación Secundaria Obligatoria (ESO)<br />Herramienta de creación: eXeLearning 3</p>\n<p><br /></p>\n<p><strong>Descripción</strong></p>\n<p>Este recurso educativo digital ha sido diseñado como una Situación de Aprendizaje para la materia de Física y Química de 2.º ESO.</p>\n<p>El proyecto introduce al alumnado en el método científico mediante actividades prácticas, experimentales y cooperativas, fomentando el pensamiento crítico, la competencia digital y la alfabetización científica.</p>\n<p>A lo largo de la situación de aprendizaje, el alumnado desarrolla investigaciones sencillas, interpreta resultados experimentales y comunica sus conclusiones mediante informes, pósteres científicos y exposiciones orales.</p>\n<p><strong>Licencias</strong></p>\n<p>Este recurso se comparte bajo licencia:</p>\n<p><strong>Creative Commons</strong><br />CC BY-SA 4.0<br /></p>\n<p>Se permite:</p>\n<ul>\n<li>compartir,<br /></li>\n<li>copiar,<br /></li>\n<li>adaptar,<br /></li>\n<li>y reutilizar el material,<br /></li>\n</ul>\n<p>siempre que:</p>\n<ul>\n<li>se reconozca la autoría,<br /></li>\n<li>y las obras derivadas se compartan con la misma licencia.</li>\n</ul>\n<p><strong>Recursos y materiales utilizados</strong><br />Las imágenes, iconos y recursos multimedia utilizados en este proyecto pertenecen a sus respectivos autores y se han utilizado con fines educativos respetando sus licencias de uso.</p>\n<p>Herramientas utilizadas:</p>\n<ul>\n<li>eXeLearning 3<br /></li>\n<li>Canva<br /></li>\n<li>Google Forms<br /></li>\n<li>Google Drive<br /></li>\n<li>Recursos educativos abiertos (REA)</li>\n</ul>\n<p><br /></p>\n<p><a href=\"https://drive.google.com/file/d/1-H7GnU8DVVF8y_abOQEN3j4bpTn0ozlN/view?usp=sharing\" title=\"\">DESCARGAR ARCHIVO EDITABLE (.elp)</a></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
